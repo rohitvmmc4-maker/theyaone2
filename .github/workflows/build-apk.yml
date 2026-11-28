@@ -21,8 +21,9 @@ jobs:
         with:
           gradle-version: "8.11.1"
 
-      - run: gradle -p android assembleDebug
+      - run: unzip -o DOC-20261128-WA0086.zip 'android/*' 'docs/*'
 
+      - run: gradle -p android assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: TheyaOne-APK
